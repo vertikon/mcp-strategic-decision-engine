@@ -4,11 +4,11 @@ import (
 	"context"
 	"fmt"
 
-	"github.com/vertikon/mcp-hulk/internal/domain/entities"
-	"github.com/vertikon/mcp-hulk/internal/domain/repositories"
-	"github.com/vertikon/mcp-hulk/internal/domain/value_objects"
-	"github.com/vertikon/mcp-hulk/internal/mcp/generators"
-	"github.com/vertikon/mcp-hulk/pkg/logger"
+	"github.com/vertikon/mcp-strategic-decision-engine/internal/domain/entities"
+	"github.com/vertikon/mcp-strategic-decision-engine/internal/domain/repositories"
+	"github.com/vertikon/mcp-strategic-decision-engine/internal/domain/value_objects"
+	"github.com/vertikon/mcp-strategic-decision-engine/internal/mcp/generators"
+	"github.com/vertikon/mcp-strategic-decision-engine/pkg/logger"
 	"go.uber.org/zap"
 )
 

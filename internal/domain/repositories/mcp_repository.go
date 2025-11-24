@@ -4,7 +4,7 @@ package repositories
 import (
 	"context"
 
-	"github.com/vertikon/mcp-hulk/internal/domain/entities"
+	"github.com/vertikon/mcp-strategic-decision-engine/internal/domain/entities"
 )
 
 // MCPRepository defines the interface for MCP persistence

@@ -5,7 +5,7 @@ import (
 	"fmt"
 	"testing"
 
-	"github.com/vertikon/mcp-hulk/internal/domain/entities"
+	"github.com/vertikon/mcp-strategic-decision-engine/internal/domain/entities"
 )
 
 // mockKnowledgeRepository is a mock implementation of KnowledgeRepository

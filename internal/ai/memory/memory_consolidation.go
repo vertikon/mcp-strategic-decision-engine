@@ -5,7 +5,7 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/vertikon/mcp-hulk/internal/domain/entities"
+	"github.com/vertikon/mcp-strategic-decision-engine/internal/domain/entities"
 )
 
 // ConsolidationPolicy defines policy for memory consolidation
